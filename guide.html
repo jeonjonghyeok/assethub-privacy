@@ -39,8 +39,10 @@
   <p class="lead">거래소·증권사 잔고를 자산관리에 자동으로 불러오려면, 각 회사 사이트에서 <strong>조회용 API 키</strong>를 직접 만들어 앱에 붙여 넣어야 해요. 기관을 골라 순서대로 따라 하세요.</p>
 
   <nav>
-    <a href="#upbit">업비트</a><a href="#bithumb">빗썸</a><a href="#binance">바이낸스</a>
-    <a href="#hantu">한국투자증권</a><a href="#kiwoom">키움증권</a><a href="#lssec">LS증권</a>
+    <a href="#upbit">업비트</a><a href="#bithumb">빗썸</a><a href="#coinone">코인원</a><a href="#korbit">코빗</a><a href="#gopax">고팍스</a>
+    <a href="#binance">바이낸스</a><a href="#okx">OKX</a><a href="#bybit">바이비트</a><a href="#bitget">비트겟</a><a href="#kucoin">쿠코인</a>
+    <a href="#gate">게이트</a><a href="#mexc">MEXC</a><a href="#kraken">크라켄</a><a href="#coinbase">코인베이스</a>
+    <a href="#hantu">한국투자증권</a><a href="#kiwoom">키움증권</a><a href="#lssec">LS증권</a><a href="#dbsec">DB증권</a>
   </nav>
 
   <div class="card">
@@ -49,7 +51,7 @@
       <li><strong>조회 권한만</strong> 켜 주세요. 주문·출금·이체 권한은 필요 없어요. 앱은 잔고를 읽기만 해요.</li>
       <li>키는 <strong>암호화해서</strong> 이 폰에 저장돼요. 백업 파일·드라이브 백업에는 함께 암호화해서 들어가, 폰을 바꿔도 다시 연결하지 않아도 돼요.</li>
       <li><strong>Secret Key(시크릿키)는 발급 화면에서 한 번만</strong> 보여 주는 곳이 많아요. 바로 복사해 앱에 붙여 넣으세요. 놓쳤다면 키를 지우고 새로 만들면 돼요.</li>
-      <li><strong>허용 IP</strong>를 꼭 넣어야 하는 곳(업비트·빗썸·키움)은 앱 연동 화면의 <span class="k">지금 이 폰의 IP 확인</span> 버튼으로 IP를 복사해 넣으세요. <strong>집 와이파이</strong>에 연결된 상태에서 확인해야 해요. 휴대폰 데이터 IP는 자주 바뀌어요.</li>
+      <li><strong>허용 IP</strong>를 꼭 넣어야 하는 곳(업비트·빗썸·코인원·코빗·키움)은 앱 연동 화면의 <span class="k">지금 이 폰의 IP 확인</span> 버튼으로 IP를 복사해 넣으세요. <strong>집 와이파이</strong>에 연결된 상태에서 확인해야 해요. 휴대폰 데이터 IP는 자주 바뀌어요.</li>
     </ul>
   </div>
 
@@ -79,6 +81,35 @@
     </ol>
   </section>
 
+  <section class="card" id="coinone">
+    <div class="hd"><h2>코인원 <span class="tag">IP 등록 필수</span></h2><a class="site" href="https://coinone.co.kr">coinone.co.kr ↗</a></div>
+    <ol>
+      <li>브라우저로 <strong>coinone.co.kr</strong>에 로그인하고 <span class="k">Open API</span>(개발자 센터) 메뉴로 들어가요.</li>
+      <li>새 키를 만들면서 권한은 <strong>잔고조회</strong>만 체크해요.</li>
+      <li>허용 IP에 자산관리 앱에서 복사한 IP를 넣어요.</li>
+      <li>나온 <strong>Access Token</strong>과 <strong>Secret Key</strong>를 앱의 Access Key·Secret Key 칸에 붙여 넣어요.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="korbit">
+    <div class="hd"><h2>코빗 <span class="tag">IP 등록 필수</span></h2><a class="site" href="https://www.korbit.co.kr">korbit.co.kr ↗</a></div>
+    <ol>
+      <li>브라우저로 <strong>korbit.co.kr</strong>에 로그인하고 <span class="k">마이페이지</span> → <span class="k">API 관리</span>로 들어가요.</li>
+      <li>키 종류는 <strong>HMAC-SHA256</strong>으로 만들어요. (ED25519 키는 아직 연결할 수 없어요)</li>
+      <li>권한은 <strong>자산 조회</strong>만 켜고, 허용 IP에 앱에서 복사한 IP를 넣어요.</li>
+      <li><strong>API Key</strong>와 <strong>Secret Key</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="gopax">
+    <div class="hd"><h2>고팍스</h2><a class="site" href="https://www.gopax.co.kr">gopax.co.kr ↗</a></div>
+    <ol>
+      <li><strong>gopax.co.kr</strong>에 로그인하고 <span class="k">API 관리</span> 메뉴로 들어가요.</li>
+      <li>조회 권한만 있는 키를 만들어요.</li>
+      <li><strong>API Key</strong>와 <strong>Secret Key</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+  </section>
+
   <section class="card" id="binance">
     <div class="hd"><h2>바이낸스</h2><a class="site" href="https://www.binance.com/ko/my/settings/api-management">API 관리 ↗</a></div>
     <ol>
@@ -88,6 +119,83 @@
       <li><strong>API Key</strong>와 <strong>Secret Key</strong>를 앱의 Access Key·Secret Key 칸에 붙여 넣어요.</li>
     </ol>
     <div class="note">바이낸스는 IP 제한이 없어도 조회 키를 쓸 수 있어요. 더 안전하게 쓰고 싶다면 IP 제한을 켜고 집 와이파이 IP를 넣어도 돼요.</div>
+  </section>
+
+  <section class="card" id="okx">
+    <div class="hd"><h2>OKX <span class="tag">Passphrase 필요</span></h2><a class="site" href="https://www.okx.com/account/my-api">API 관리 ↗</a></div>
+    <ol>
+      <li>OKX에 로그인하고 <span class="k">프로필</span> → <span class="k">API</span>로 들어가 <span class="k">API 키 만들기</span>를 눌러요.</li>
+      <li>권한은 <strong>Read(읽기)</strong>만 고르고, <strong>Passphrase</strong>(키 전용 암호)를 정해요.</li>
+      <li><strong>API Key</strong>, <strong>Secret Key</strong>, 정한 <strong>Passphrase</strong> 세 가지를 앱에 넣어요.</li>
+    </ol>
+    <div class="note">OKX 미국·유럽 계정 키는 연결되지 않을 수 있어요.</div>
+  </section>
+
+  <section class="card" id="bybit">
+    <div class="hd"><h2>바이비트</h2><a class="site" href="https://www.bybit.com/app/user/api-management">API 관리 ↗</a></div>
+    <ol>
+      <li>바이비트에 로그인하고 <span class="k">계정</span> → <span class="k">API</span>로 들어가 <strong>시스템 생성 API 키</strong>를 만들어요.</li>
+      <li>권한은 <strong>읽기 전용(Read-Only)</strong>으로 골라요.</li>
+      <li><strong>API Key</strong>와 <strong>Secret Key</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+    <div class="note">IP를 묶지 않은 키는 약 3개월 뒤 만료될 수 있어요. 만료되면 새 키를 만들어 앱의 <span class="k">연결 관리 → 다시 인증</span>에 넣어 주세요.</div>
+  </section>
+
+  <section class="card" id="bitget">
+    <div class="hd"><h2>비트겟 <span class="tag">Passphrase 필요</span></h2><a class="site" href="https://www.bitget.com/account/newapi">API 관리 ↗</a></div>
+    <ol>
+      <li>비트겟에 로그인하고 <span class="k">API 관리</span>에서 <strong>시스템 생성 API 키</strong>를 만들어요.</li>
+      <li>권한은 <strong>읽기 전용</strong>, <strong>Passphrase</strong>를 정해요.</li>
+      <li><strong>API Key</strong>, <strong>Secret Key</strong>, <strong>Passphrase</strong>를 앱에 넣어요.</li>
+    </ol>
+    <div class="note">지금은 현물 계정 잔고를 불러와요.</div>
+  </section>
+
+  <section class="card" id="kucoin">
+    <div class="hd"><h2>쿠코인 <span class="tag">Passphrase 필요</span></h2><a class="site" href="https://www.kucoin.com/account/api">API 관리 ↗</a></div>
+    <ol>
+      <li>쿠코인에 로그인하고 <span class="k">API 관리</span> → <span class="k">API 만들기</span>를 눌러요.</li>
+      <li>권한은 <strong>General(일반)</strong>만 두고, <strong>Passphrase</strong>를 정해요.</li>
+      <li><strong>API Key</strong>, <strong>Secret Key</strong>, <strong>Passphrase</strong>를 앱에 넣어요.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="gate">
+    <div class="hd"><h2>게이트</h2><a class="site" href="https://www.gate.com/myaccount/api_key_manage">API 관리 ↗</a></div>
+    <ol>
+      <li>게이트에 로그인하고 <span class="k">API 관리</span>에서 키를 만들어요.</li>
+      <li>권한은 <strong>현물(Spot) 읽기 전용</strong>만 켜요.</li>
+      <li><strong>API Key</strong>와 <strong>Secret Key</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="mexc">
+    <div class="hd"><h2>MEXC</h2><a class="site" href="https://www.mexc.com/user/openapi">API 관리 ↗</a></div>
+    <ol>
+      <li>MEXC에 로그인하고 <span class="k">API 관리</span>에서 키를 만들어요.</li>
+      <li>권한은 <strong>계정 정보 보기(읽기)</strong>만 켜요.</li>
+      <li><strong>Access Key</strong>와 <strong>Secret Key</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+    <div class="note">IP를 연결하지 않은 MEXC 키는 90일 뒤 만료돼요. 만료되면 새 키로 다시 인증해 주세요.</div>
+  </section>
+
+  <section class="card" id="kraken">
+    <div class="hd"><h2>크라켄</h2><a class="site" href="https://pro.kraken.com/app/settings/api">API 관리 ↗</a></div>
+    <ol>
+      <li>크라켄에 로그인하고 <span class="k">Settings</span> → <span class="k">API</span>에서 새 키를 만들어요.</li>
+      <li>권한은 <strong>Funds – Query</strong>만 켜요.</li>
+      <li><strong>API Key</strong>와 <strong>Private Key</strong>를 앱의 Access Key·Secret Key 칸에 붙여 넣어요.</li>
+    </ol>
+    <div class="note">같은 키를 다른 프로그램에서도 쓰면 조회가 실패할 수 있어요. 자산관리 전용 키를 따로 만들어 주세요.</div>
+  </section>
+
+  <section class="card" id="coinbase">
+    <div class="hd"><h2>코인베이스</h2><a class="site" href="https://portal.cdp.coinbase.com/projects/api-keys">CDP API 키 ↗</a></div>
+    <ol>
+      <li>코인베이스 개발자 플랫폼(CDP)에 로그인해 <span class="k">API Keys</span> → <span class="k">Create API key</span>를 눌러요.</li>
+      <li>권한은 <strong>View(보기)</strong>만, 고급 설정의 서명 방식은 <strong>ECDSA</strong>로 골라요. (Ed25519 키는 연결할 수 없어요)</li>
+      <li>나온 <strong>키 이름</strong>(organizations/…/apiKeys/…)을 앱의 ‘API 키 이름’에, <strong>Private Key</strong>(-----BEGIN EC PRIVATE KEY-----로 시작) 전체를 ‘Private Key’에 붙여 넣어요.</li>
+    </ol>
   </section>
 
   <section class="card">
@@ -126,6 +234,17 @@
       <li><span class="k">API 신청</span>에서 연동할 계좌를 고르고 신청해요.</li>
       <li>발급된 <strong>앱키(App Key)</strong>와 <strong>시크릿키(Secret Key)</strong>를 복사해 앱에 붙여 넣어요.</li>
     </ol>
+    <div class="note">LS증권은 예전 이베스트투자증권이에요.</div>
+  </section>
+
+  <section class="card" id="dbsec">
+    <div class="hd"><h2>DB증권</h2><a class="site" href="https://openapi.dbsec.co.kr">DB증권 Open API ↗</a></div>
+    <ol>
+      <li><strong>openapi.dbsec.co.kr</strong>에 DB증권 아이디로 로그인해요.</li>
+      <li>Open API 서비스를 신청하고 연동할 계좌를 골라요.</li>
+      <li>발급된 <strong>앱키(App Key)</strong>와 <strong>시크릿키(App Secret)</strong>를 앱에 붙여 넣어요.</li>
+    </ol>
+    <div class="note">국내 주식과 해외 주식 잔고를 함께 불러와요. 모의투자가 아니라 실전 키를 넣어 주세요.</div>
   </section>
 
   <footer>
